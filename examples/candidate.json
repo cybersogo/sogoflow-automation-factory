@@ -1,0 +1,127 @@
+{
+  "name": "Architecture projection \u2014 not executable",
+  "active": false,
+  "nodes": [
+    {
+      "name": "Route request",
+      "id": "15c76882-7f01-47d9-99b8-559511a7d964",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -448,
+        288
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Save record",
+      "id": "80214abd-ff65-4f29-aa1f-c0e7d6c28582",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -224,
+        144
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Unknown service",
+      "id": "ef3c0822-5858-43cc-9c59-be679fc4f90a",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -224,
+        336
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Prepare review input",
+      "id": "d6cd9cbb-ad25-4bef-8de8-eebe8361c42c",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -224,
+        608
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Call qualification module",
+      "id": "492b6a2b-9f87-4318-95b6-58fa1a0d072e",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        608
+      ],
+      "parameters": {},
+      "disabled": true
+    }
+  ],
+  "connections": {
+    "Route request": {
+      "main": [
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Prepare review input",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Unknown service",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare review input": {
+      "main": [
+        [
+          {
+            "node": "Call qualification module",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

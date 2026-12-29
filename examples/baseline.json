@@ -1,0 +1,86 @@
+{
+  "name": "Architecture projection \u2014 not executable",
+  "active": false,
+  "nodes": [
+    {
+      "name": "Route request",
+      "id": "15c76882-7f01-47d9-99b8-559511a7d964",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -448,
+        288
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Save record",
+      "id": "80214abd-ff65-4f29-aa1f-c0e7d6c28582",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -224,
+        144
+      ],
+      "parameters": {},
+      "disabled": true
+    },
+    {
+      "name": "Unknown service",
+      "id": "ef3c0822-5858-43cc-9c59-be679fc4f90a",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        -224,
+        336
+      ],
+      "parameters": {},
+      "disabled": true
+    }
+  ],
+  "connections": {
+    "Route request": {
+      "main": [
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Save record",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Unknown service",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
